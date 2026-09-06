@@ -1,0 +1,7 @@
+{
+    "MinifiyAll": True,
+    "CustomPlugins": {
+        "RewriteToLua51": [],
+        "EncryptStrings": [],
+    }
+}
